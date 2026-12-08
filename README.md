@@ -79,18 +79,5 @@ docs/images/         captures d'écran du README
 
 ---
 
-## Feuille de route
-- **Version 1 : l'introduction**
-  - [x] Phishing : 6 niveaux × 3 scénarios
-  - [x] Mots de passe : 6 niveaux × 3 scénarios, rainbow table générée
-  - [ ] Gestion d'incident : refonte (3 scénarios par niveau, niveau 6, débriefing personnalisé)
-  - [ ] Passe d'éclairage du Hub, allègement des modèles 3D
-  - [ ] Build WebGL et publication sur itch.io
-- **Version 2 : le mode scénario**
-  - [ ] Le joueur compose sa propre situation (profil, lieu) et affronte un scénario qui mélange les thèmes débloqués, avec une difficulté fondée sur ses trophées
-  - [ ] Exploration en point-and-click (maison, bureau) : chercher, fouiller, repérer les failles
-
----
-
 ## Auteur
 - **Sébastien**
